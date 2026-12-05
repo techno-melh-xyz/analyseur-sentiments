@@ -23,3 +23,6 @@ Le regroupement des cinq classes en trois polarités est pédagogique et ne rend
 ## Validation
 
 Contrôle de syntaxe des modules et test de l'interprétation des scores. L'inférence réelle avec téléchargement des poids doit être vérifiée dans un navigateur connecté. Les tests de logique utilisent des données fictives uniquement pour vérifier le code ; aucun résultat fictif n'est inclus dans l'application.
+
+## Exemples pédagogiques
+Dix phrases proposées par l’enseignant, avec traductions intégrées dans les onze langues de l’interface. Le champ est vide au démarrage. La comparaison multilingue porte sur la phrase choisie et insérée sans modification, et non sur une traduction automatique du texte libre. Les textes libres peuvent toujours être analysés dans leur langue d’origine. Les traductions sont des propositions manuelles, non validées par des locuteurs natifs.
