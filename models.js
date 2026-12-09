@@ -40,7 +40,7 @@ export const examples = [
   {
     "name": "Le film du ciné-club n’était pas mal.",
     "texts": {
-      "fr": "Le film du ciné-club n’était pas mal.",
+      "fr": "Le film du ciné-club était pas mal.",
       "en": "The film at the film club was not bad.",
       "es": "La película del cineclub no estuvo mal.",
       "de": "Der Film im Filmclub war nicht schlecht.",
